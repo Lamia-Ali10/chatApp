@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui version="4.0">
+	<class>projectwhatsAPPClass</class>
+	<widget class="QMainWindow" name="projectwhatsAPPClass">
+		<property name="geometry">
+			<rect>
+				<x>0</x>
+				<y>0</y>
+				<width>911</width>
+				<height>612</height>
+			</rect>
+		</property>
+		<property name="windowTitle">
+			<string>Contacts</string>
+		</property>
+		<property name="styleSheet">
+			<string notr="true">
+				QMainWindow {
+				background-color: rgb(249, 245, 240);
+				}
+			</string>
+		</property>
+		<widget class="QWidget" name="centralWidget">
+			<property name="styleSheet">
+				<string notr="true">
+					QWidget#centralWidget {
+					background-color: rgb(249, 245, 240);
+					}
+				</string>
+			</property>
+			<layout class="QVBoxLayout" name="verticalLayout">
+				<property name="spacing">
+					<number>10</number>
+				</property>
+				<property name="leftMargin">
+					<number>20</number>
+				</property>
+				<property name="topMargin">
+					<number>20</number>
+				</property>
+				<property name="rightMargin">
+					<number>20</number>
+				</property>
+				<property name="bottomMargin">
+					<number>20</number>
+				</property>
+				<item>
+					<widget class="QLabel" name="titleLabel">
+						<property name="font">
+							<font>
+								<pointsize>18</pointsize>
+								<weight>75</weight>
+								<bold>true</bold>
+							</font>
+						</property>
+						<property name="styleSheet">
+							<string notr="true">
+								QLabel {
+								color: #000048;
+								padding: 10px;
+								}
+							</string>
+						</property>
+						<property name="text">
+							<string>My Contacts</string>
+						</property>
+					</widget>
+				</item>
+				<item>
+					<widget class="QLineEdit" name="searchBar">
+						<property name="minimumSize">
+							<size>
+								<width>0</width>
+								<height>40</height>
+							</size>
+						</property>
+						<property name="font">
+							<font>
+								<pointsize>10</pointsize>
+							</font>
+						</property>
+						<property name="styleSheet">
+							<string notr="true">
+								QLineEdit {
+								background-color: white;
+								border: 1px solid #cccccc;
+								border-radius: 20px;
+								padding: 8px 15px;
+								color: #000048;
+								}
+
+								QLineEdit:focus {
+								border: 2px solid #000048;
+								background-color: #ffffff;
+								}
+
+								QLineEdit::placeholder {
+								color: #8696A0;
+								}
+							</string>
+						</property>
+						<property name="placeholderText">
+							<string>Search contacts...</string>
+						</property>
+					</widget>
+				</item>
+				<item>
+					<widget class="QListView" name="listContacts">
+						<property name="maximumSize">
+							<size>
+								<width>16777215</width>
+								<height>16777215</height>
+							</size>
+						</property>
+						<property name="styleSheet">
+							<string notr="true">
+								QListView {
+								background-color: rgb(249, 245, 240);
+								border: none;
+								outline: none;
+								padding: 5px;
+								}
+
+								QListView::item {
+								background-color: white;
+								border: 1px solid #E9EDEF;
+								border-radius: 10px;
+								padding: 15px;
+								margin: 5px 0px;
+								color: #000048;
+								font-size: 12pt;
+								}
+
+								QListView::item:selected {
+								background-color: #000048;
+								color: white;
+								border: 1px solid #000048;
+								}
+
+								QListView::item:hover {
+								background-color: #f0f0f5;
+								border: 1px solid #000048;
+								}
+							</string>
+						</property>
+					</widget>
+				</item>
+			</layout>
+		</widget>
+		<widget class="QMenuBar" name="menuBar">
+			<property name="geometry">
+				<rect>
+					<x>0</x>
+					<y>0</y>
+					<width>911</width>
+					<height>26</height>
+				</rect>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QMenuBar {
+					background-color: #000048;
+					color: white;
+					}
+
+					QMenuBar::item {
+					background-color: transparent;
+					color: white;
+					}
+
+					QMenuBar::item:selected {
+					background-color: #1a2d42;
+					}
+				</string>
+			</property>
+		</widget>
+		<widget class="QToolBar" name="mainToolBar">
+			<property name="styleSheet">
+				<string notr="true">
+					QToolBar {
+					background-color: #000048;
+					border: none;
+					}
+				</string>
+			</property>
+			<attribute name="toolBarArea">
+				<enum>TopToolBarArea</enum>
+			</attribute>
+			<attribute name="toolBarBreak">
+				<bool>false</bool>
+			</attribute>
+		</widget>
+		<widget class="QStatusBar" name="statusBar">
+			<property name="styleSheet">
+				<string notr="true">
+					QStatusBar {
+					background-color: rgb(249, 245, 240);
+					color: #000048;
+					}
+				</string>
+			</property>
+		</widget>
+	</widget>
+	<layoutdefault spacing="6" margin="11"/>
+	<resources>
+		<include location="projectwhatsAPP.qrc"/>
+	</resources>
+	<connections>
+		<connection>
+			<sender>listContacts</sender>
+			<signal>clicked(QModelIndex)</signal>
+			<receiver>projectwhatsAPPClass</receiver>
+			<slot>on_listContacts_clicked(QModelIndex)</slot>
+			<hints>
+				<hint type="sourcelabel">
+					<x>84</x>
+					<y>492</y>
+				</hint>
+				<hint type="destinationlabel">
+					<x>45</x>
+					<y>583</y>
+				</hint>
+			</hints>
+		</connection>
+	</connections>
+	<slots>
+		<slot>on_listContacts_clicked(QModelIndex)</slot>
+	</slots>
+</ui>

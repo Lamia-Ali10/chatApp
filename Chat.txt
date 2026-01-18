@@ -1,0 +1,21 @@
+ChatRoomID: 1
+Name: Friendsss
+Type: one_to_one
+Users: 1010 1020 
+LastSeen: 1010=2025-05-14_15:21:02 1020=2025-04-25_15:10:00 
+Messages: M005 M007 
+---
+ChatRoomID: 2
+Name: Project Team
+Type: group_chat
+Users: 2010 2020 2030 
+LastSeen: 2010=2025-04-26_09:15:00 2020=2025-04-26_10:20:00 2030=2025-04-26_11:30:00 
+Messages: msg003 msg004 
+---
+ChatRoomID: 3
+Name: jii
+Type: one_to_one
+Users: 1010 1030 
+LastSeen: 1010=2025-05-11_19:28:57 1020=2025-04-25_15:10:00 
+Messages: M008 
+---

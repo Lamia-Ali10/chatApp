@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+	<class>add_newGroupClass</class>
+	<widget class="QWidget" name="add_newGroupClass">
+		<property name="geometry">
+			<rect>
+				<x>0</x>
+				<y>0</y>
+				<width>658</width>
+				<height>517</height>
+			</rect>
+		</property>
+		<property name="styleSheet">
+			<string notr="true">
+				QWidget#add_newGroupClass {
+				background-color: rgb(249, 245, 240);
+				}
+			</string>
+		</property>
+		<property name="windowTitle">
+			<string>Add New Group</string>
+		</property>
+		<layout class="QFormLayout" name="formLayout">
+			<property name="verticalSpacing">
+				<number>30</number>
+			</property>
+			<item row="0" column="1">
+				<widget class="QLabel" name="label">
+					<property name="minimumSize">
+						<size>
+							<width>0</width>
+							<height>50</height>
+						</size>
+					</property>
+					<property name="font">
+						<font>
+							<pointsize>16</pointsize>
+							<weight>75</weight>
+							<bold>true</bold>
+						</font>
+					</property>
+					<property name="styleSheet">
+						<string notr="true">
+							QLabel {
+							color: #000048;
+							}
+						</string>
+					</property>
+					<property name="text">
+						<string>Create Group Chat</string>
+					</property>
+					<property name="alignment">
+						<set>Qt::AlignCenter</set>
+					</property>
+				</widget>
+			</item>
+			<item row="2" column="0">
+				<widget class="QLabel" name="label_2">
+					<property name="minimumSize">
+						<size>
+							<width>100</width>
+							<height>80</height>
+						</size>
+					</property>
+					<property name="styleSheet">
+						<string notr="true">
+							QLabel {
+							color: #000048;
+							font-size: 14pt;
+							font-weight: 600;
+							}
+						</string>
+					</property>
+					<property name="text">
+						<string>Group Name</string>
+					</property>
+				</widget>
+			</item>
+			<item row="2" column="1">
+				<widget class="QLineEdit" name="group_n">
+					<property name="maximumSize">
+						<size>
+							<width>382</width>
+							<height>16777215</height>
+						</size>
+					</property>
+					<property name="styleSheet">
+						<string notr="true">
+							QLineEdit {
+							font-size: 16px;
+							padding: 12px 15px;
+							border-radius: 20px;
+							border: 1.5px solid #000048;
+							background-color: white;
+							min-height: 45px;
+							color: #000048;
+							}
+							QLineEdit:focus {
+							border: 2px solid #000048;
+							background-color: #F7F6F4;
+							}
+						</string>
+					</property>
+				</widget>
+			</item>
+			<item row="3" column="0">
+				<widget class="QPushButton" name="add_member">
+					<property name="minimumSize">
+						<size>
+							<width>170</width>
+							<height>50</height>
+						</size>
+					</property>
+					<property name="styleSheet">
+						<string notr="true">
+							QPushButton {
+							background-color: #000048;
+							color: white;
+							font-size: 16px;
+							font-weight: bold;
+							border: none;
+							border-radius: 10px;
+							padding: 12px 24px;
+							margin: 10px 5px;
+							}
+							QPushButton:hover {
+							background-color: #202060;
+							}
+							QPushButton:pressed {
+							background-color: #0a1520;
+							}
+						</string>
+					</property>
+					<property name="text">
+						<string>Add Members</string>
+					</property>
+				</widget>
+			</item>
+			<item row="3" column="1">
+				<widget class="QLineEdit" name="member_phone">
+					<property name="maximumSize">
+						<size>
+							<width>382</width>
+							<height>16777215</height>
+						</size>
+					</property>
+					<property name="styleSheet">
+						<string notr="true">
+							QLineEdit {
+							font-size: 16px;
+							padding: 12px 15px;
+							border-radius: 20px;
+							border: 1.5px solid #000048;
+							background-color: white;
+							min-height: 45px;
+							color: #000048;
+							}
+							QLineEdit:focus {
+							border: 2px solid #000048;
+							background-color: #F7F6F4;
+							}
+						</string>
+					</property>
+				</widget>
+			</item>
+			<item row="6" column="0">
+				<widget class="QPushButton" name="Create">
+					<property name="minimumSize">
+						<size>
+							<width>200</width>
+							<height>50</height>
+						</size>
+					</property>
+					<property name="styleSheet">
+						<string notr="true">
+							QPushButton {
+							background-color: #000048;
+							color: white;
+							font-size: 16px;
+							font-weight: bold;
+							border: none;
+							border-radius: 10px;
+							padding: 12px 24px;
+							margin: 10px 5px;
+							}
+							QPushButton:hover {
+							background-color: #202060;
+							}
+							QPushButton:pressed {
+							background-color: #0a1520;
+							}
+						</string>
+					</property>
+					<property name="text">
+						<string>Create</string>
+					</property>
+				</widget>
+			</item>
+		</layout>
+	</widget>
+	<layoutdefault spacing="6" margin="11"/>
+	<resources/>
+	<connections>
+		<connection>
+			<sender>add_member</sender>
+			<signal>clicked()</signal>
+			<receiver>add_newGroupClass</receiver>
+			<slot>select_members()</slot>
+			<hints>
+				<hint type="sourcelabel">
+					<x>55</x>
+					<y>165</y>
+				</hint>
+				<hint type="destinationlabel">
+					<x>311</x>
+					<y>245</y>
+				</hint>
+			</hints>
+		</connection>
+		<connection>
+			<sender>Create</sender>
+			<signal>clicked()</signal>
+			<receiver>add_newGroupClass</receiver>
+			<slot>on_create_group_button_clicked()</slot>
+			<hints>
+				<hint type="sourcelabel">
+					<x>161</x>
+					<y>291</y>
+				</hint>
+				<hint type="destinationlabel">
+					<x>260</x>
+					<y>325</y>
+				</hint>
+			</hints>
+		</connection>
+	</connections>
+	<slots>
+		<slot>select_members()</slot>
+		<slot>on_create_group_button_clicked()</slot>
+	</slots>
+</ui>

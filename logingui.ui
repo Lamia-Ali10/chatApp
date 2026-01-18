@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>logincontClass</class>
+ <widget class="QMainWindow" name="logincontClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>727</width>
+    <height>592</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>200</width>
+    <height>0</height>
+   </size>
+  </property>
+  <property name="font">
+   <font>
+    <pointsize>10</pointsize>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>logincont</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#centralWidget {
+    background-color:rgb(249, 245, 240);
+}</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <layout class="QFormLayout" name="formLayout">
+    <item row="0" column="1">
+     <widget class="QLabel" name="label_3">
+      <property name="minimumSize">
+       <size>
+        <width>100</width>
+        <height>100</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>300</width>
+        <height>100</height>
+       </size>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: #000048;  /* Very dark navy */
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    min-height: 45px;
+    margin: 10px 5px;
+}
+
+QPushButton:hover {
+    background-color: #1a2d42;
+}
+
+QPushButton:pressed {
+    background-color: #0a1520;
+}</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:18pt; color:#000048;&quot;&gt;Welcom to chatshot&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="label">
+      <property name="minimumSize">
+       <size>
+        <width>100</width>
+        <height>80</height>
+       </size>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+        <weight>50</weight>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: #000048;  /* Very dark navy */
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    min-height: 45px;
+    margin: 10px 5px;
+}
+
+QPushButton:hover {
+    background-color: #1a2d42;
+}
+
+QPushButton:pressed {
+    background-color: #0a1520;
+}
+
+</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:600; color:#000048;&quot;&gt;phone number :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="phone_n">
+      <property name="minimumSize">
+       <size>
+        <width>382</width>
+        <height>87</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>382</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+								font-size: 16px;
+								padding: 12px 15px;
+								border-radius: 20px;  /* More rounded corners */
+								border: 1px solid #000048;
+								background-color: white;
+								min-height: 45px;
+								min-width: 350px;     /* Increased minimum width */
+								width: 350px;         /* Set a fixed width */
+								max-width: 450px;     /* Maximum width (optional) */
+								margin: 8px 0;
+								}
+
+								QLineEdit:focus {
+								border: 2px solid #000048;
+								background-color: #FAFAFA;  /* Slightly different background when focused */
+								}</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QLabel" name="label_2">
+      <property name="minimumSize">
+       <size>
+        <width>100</width>
+        <height>80</height>
+       </size>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+        <weight>50</weight>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: #000048;  /* Very dark navy */
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    min-height: 45px;
+    margin: 10px 5px;
+}
+
+QPushButton:hover {
+    background-color: #000048;
+}
+
+QPushButton:pressed {
+    background-color: #0a1520;
+}</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:600; color:#000048;&quot;&gt;password :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QLineEdit" name="password">
+      <property name="minimumSize">
+       <size>
+        <width>382</width>
+        <height>87</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>382</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+								font-size: 16px;
+								padding: 12px 15px;
+								border-radius: 20px;  /* More rounded corners */
+								border: 1px solid #000048;
+								background-color: white;
+								min-height: 45px;
+								min-width: 350px;     /* Increased minimum width */
+								width: 350px;         /* Set a fixed width */
+								max-width: 450px;     /* Maximum width (optional) */
+								margin: 8px 0;
+								}
+
+								QLineEdit:focus {
+								border: 2px solid #000048;
+								background-color: #FAFAFA;  /* Slightly different background when focused */
+								}</string>
+      </property>
+     </widget>
+    </item>
+    <item row="7" column="0">
+     <widget class="QPushButton" name="login">
+      <property name="minimumSize">
+       <size>
+        <width>200</width>
+        <height>89</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>100</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: #000048;  /* Very dark navy */
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    min-height: 45px;
+    margin: 10px 5px;
+}
+
+QPushButton:hover {
+    background-color: #1a2d42;
+}
+
+QPushButton:pressed {
+    background-color: #0a1520;
+}</string>
+      </property>
+      <property name="text">
+       <string>login</string>
+      </property>
+     </widget>
+    </item>
+    <item row="6" column="0">
+     <widget class="QPushButton" name="register_2">
+      <property name="minimumSize">
+       <size>
+        <width>200</width>
+        <height>89</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>100</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: #000048;  /* Very dark navy */
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    min-height: 45px;
+    margin: 10px 5px;
+}
+
+QPushButton:hover {
+    background-color: #1a2d42;
+}
+
+QPushButton:pressed {
+    background-color: #0a1520;
+}</string>
+      </property>
+      <property name="text">
+       <string>register</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>727</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QToolBar" name="mainToolBar">
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+  </widget>
+  <widget class="QStatusBar" name="statusBar"/>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>register_2</sender>
+   <signal>clicked()</signal>
+   <receiver>logincontClass</receiver>
+   <slot>onRegister_click()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>194</x>
+     <y>358</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>333</x>
+     <y>407</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>login</sender>
+   <signal>clicked()</signal>
+   <receiver>logincontClass</receiver>
+   <slot>onLogin_click()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>158</x>
+     <y>290</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>348</x>
+     <y>318</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+ <slots>
+  <slot>onLogin_click()</slot>
+  <slot>onRegister_click()</slot>
+ </slots>
+</ui>

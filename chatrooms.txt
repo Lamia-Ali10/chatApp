@@ -1,0 +1,77 @@
+ChatRoomID: 1
+Name:
+Type:ahhhhhhhhh
+Users: 01021537196 01111111111 
+LastSeen: 01021537196=2025-09-12_21:58:41 
+Messages: 
+---
+ChatRoomID: 2
+Name:yyyyy ffffffffffffffffffffff
+Type:ahhhhhhhhh
+Users: 01021537196 01111111112 
+LastSeen: 01021537196=2025-09-10_19:49:40 
+Messages: 
+---
+ChatRoomID: 3
+Name:yyyyyy ffffffffffffffffffffff
+Type:ahhhhhhhhh
+Users: 01021537196 01111111112 
+LastSeen: 01021537196=2025-09-10_19:51:17 
+Messages: 
+---
+ChatRoomID: 4
+Name:est
+Type:ahhhhhhhhh
+Users: 01021537196 01000000000 
+LastSeen: 01021537196=2025-09-10_19:51:20 
+Messages: 
+---
+ChatRoomID: 5
+Name:est
+Type:ahhhhhhhhh
+Users: 01021537196 01000000000 
+LastSeen: 01021537196=2025-09-10_19:51:20 
+Messages: 
+---
+ChatRoomID: 6
+Name:est
+Type:ahhhhhhhhh
+Users: 01021537196 01000000000 
+LastSeen: 01021537196=2025-09-10_19:51:21 
+Messages: 
+---
+ChatRoomID: 7
+Name:2 ammar
+Type:one_to_one
+Users: 01021537196 01031537196 
+LastSeen: 01021537196=2025-09-17_18:49:15 
+Messages: M045 M046 
+---
+ChatRoomID: 8
+Name:AMMAR 2
+Type:one_to_one
+Users: 01031537196 01031537196 
+LastSeen: 01031537196=2025-10-22_19:24:31 
+Messages: M012 M013 
+---
+ChatRoomID: 9
+Name:AMMAR 2
+Type:one_to_one
+Users: 01021537196 01031537196 
+LastSeen: 01021537196=2025-10-25_19:44:51 01031537196=2025-10-22_19:24:25 
+Messages: M014 M015 M016 M017 M016 M018 M019 
+---
+ChatRoomID: 10
+Name:ghhhhhhhh
+Type:group_chat
+Users: 01021537196 
+LastSeen: 01021537196=2025-10-25_19:44:54 
+Messages: M017 
+---
+ChatRoomID: 11
+Name:ghhhhhhhh
+Type:group_chat
+Users: 01031537196 01021537196 
+LastSeen: 01021537196=2025-10-25_19:59:20 
+Messages: M020 
+---

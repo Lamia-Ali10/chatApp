@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+	<class>profiledescription</class>
+	<widget class="QDialog" name="profiledescription">
+		<property name="geometry">
+			<rect>
+				<x>0</x>
+				<y>0</y>
+				<width>500</width>
+				<height>600</height>
+			</rect>
+		</property>
+		<property name="maximumSize">
+			<size>
+				<width>500</width>
+				<height>600</height>
+			</size>
+		</property>
+		<property name="windowTitle">
+			<string>Profile</string>
+		</property>
+		<property name="styleSheet">
+			<string notr="true">
+				QDialog#profiledescription {
+				background-color: rgb(249, 245, 240);
+				}
+			</string>
+		</property>
+		<widget class="QLabel" name="user_description">
+			<property name="geometry">
+				<rect>
+					<x>20</x>
+					<y>20</y>
+					<width>250</width>
+					<height>35</height>
+				</rect>
+			</property>
+			<property name="font">
+				<font>
+					<pointsize>16</pointsize>
+					<weight>75</weight>
+					<bold>true</bold>
+				</font>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QLabel {
+					color: #000048;
+					}
+				</string>
+			</property>
+			<property name="text">
+				<string>User Profile</string>
+			</property>
+		</widget>
+		<widget class="QLabel" name="p_photo">
+			<property name="geometry">
+				<rect>
+					<x>190</x>
+					<y>80</y>
+					<width>120</width>
+					<height>120</height>
+				</rect>
+			</property>
+			<property name="minimumSize">
+				<size>
+					<width>120</width>
+					<height>120</height>
+				</size>
+			</property>
+			<property name="maximumSize">
+				<size>
+					<width>120</width>
+					<height>120</height>
+				</size>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QLabel {
+					border: 3px solid #000048;
+					border-radius: 60px;
+					background-color: white;
+					}
+				</string>
+			</property>
+			<property name="text">
+				<string/>
+			</property>
+			<property name="alignment">
+				<set>Qt::AlignCenter</set>
+			</property>
+		</widget>
+		<widget class="QLabel" name="name">
+			<property name="geometry">
+				<rect>
+					<x>150</x>
+					<y>220</y>
+					<width>200</width>
+					<height>30</height>
+				</rect>
+			</property>
+			<property name="font">
+				<font>
+					<pointsize>14</pointsize>
+					<weight>75</weight>
+					<bold>true</bold>
+				</font>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QLabel {
+					color: #000048;
+					}
+				</string>
+			</property>
+			<property name="text">
+				<string>Name</string>
+			</property>
+			<property name="alignment">
+				<set>Qt::AlignCenter</set>
+			</property>
+		</widget>
+		<widget class="QLabel" name="phonenum">
+			<property name="geometry">
+				<rect>
+					<x>150</x>
+					<y>260</y>
+					<width>200</width>
+					<height>25</height>
+				</rect>
+			</property>
+			<property name="font">
+				<font>
+					<pointsize>11</pointsize>
+					<weight>50</weight>
+					<bold>false</bold>
+				</font>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QLabel {
+					color: #000048;
+					}
+				</string>
+			</property>
+			<property name="text">
+				<string>Phone Number</string>
+			</property>
+			<property name="alignment">
+				<set>Qt::AlignCenter</set>
+			</property>
+		</widget>
+		<widget class="QLabel" name="label_bio_title">
+			<property name="geometry">
+				<rect>
+					<x>50</x>
+					<y>320</y>
+					<width>100</width>
+					<height>25</height>
+				</rect>
+			</property>
+			<property name="font">
+				<font>
+					<pointsize>12</pointsize>
+					<weight>75</weight>
+					<bold>true</bold>
+				</font>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QLabel {
+					color: #000048;
+					}
+				</string>
+			</property>
+			<property name="text">
+				<string>Bio:</string>
+			</property>
+		</widget>
+		<widget class="QLabel" name="bio">
+			<property name="geometry">
+				<rect>
+					<x>50</x>
+					<y>350</y>
+					<width>400</width>
+					<height>120</height>
+				</rect>
+			</property>
+			<property name="font">
+				<font>
+					<pointsize>11</pointsize>
+					<weight>50</weight>
+					<bold>false</bold>
+				</font>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QLabel {
+					color: #000048;
+					background-color: white;
+					border: 2px solid #cccccc;
+					border-radius: 10px;
+					padding: 10px;
+					}
+				</string>
+			</property>
+			<property name="text">
+				<string>Bio text will appear here</string>
+			</property>
+			<property name="alignment">
+				<set>Qt::AlignLeft|Qt::AlignTop</set>
+			</property>
+			<property name="wordWrap">
+				<bool>true</bool>
+			</property>
+		</widget>
+		<widget class="QPushButton" name="open_contactchat">
+			<property name="geometry">
+				<rect>
+					<x>175</x>
+					<y>510</y>
+					<width>150</width>
+					<height>50</height>
+				</rect>
+			</property>
+			<property name="font">
+				<font>
+					<pointsize>12</pointsize>
+					<weight>75</weight>
+					<bold>true</bold>
+				</font>
+			</property>
+			<property name="styleSheet">
+				<string notr="true">
+					QPushButton {
+					background-color: #000048;
+					color: white;
+					font-size: 16px;
+					font-weight: bold;
+					border: none;
+					border-radius: 10px;
+					padding: 10px 20px;
+					}
+
+					QPushButton:hover {
+					background-color: #1a2d42;
+					}
+
+					QPushButton:pressed {
+					background-color: #0a1520;
+					}
+				</string>
+			</property>
+			<property name="text">
+				<string>Open Chat</string>
+			</property>
+		</widget>
+	</widget>
+	<resources/>
+	<connections>
+		<connection>
+			<sender>open_contactchat</sender>
+			<signal>clicked()</signal>
+			<receiver>profiledescription</receiver>
+			<slot>on_openChat_clicked()</slot>
+			<hints>
+				<hint type="sourcelabel">
+					<x>250</x>
+					<y>535</y>
+				</hint>
+				<hint type="destinationlabel">
+					<x>250</x>
+					<y>300</y>
+				</hint>
+			</hints>
+		</connection>
+	</connections>
+	<slots>
+		<slot>on_openChat_clicked()</slot>
+	</slots>
+</ui>

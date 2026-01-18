@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+	<class>trial2Class</class>
+	<widget class="QMainWindow" name="trial2Class">
+		<property name="geometry">
+			<rect>
+				<x>0</x>
+				<y>0</y>
+				<width>1306</width>
+				<height>859</height>
+			</rect>
+		</property>
+		<property name="sizePolicy">
+			<sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+				<horstretch>0</horstretch>
+				<verstretch>0</verstretch>
+			</sizepolicy>
+		</property>
+		<property name="windowTitle">
+			<string>trial2</string>
+		</property>
+		<widget class="QWidget" name="centralWidget">
+			<layout class="QVBoxLayout" name="verticalLayout">
+				<item>
+					<layout class="QVBoxLayout" name="headerLayout">
+						<property name="leftMargin">
+							<number>9</number>
+						</property>
+						<property name="topMargin">
+							<number>0</number>
+						</property>
+						<property name="rightMargin">
+							<number>22</number>
+						</property>
+						<property name="bottomMargin">
+							<number>0</number>
+						</property>
+						<item>
+							<widget class="QLabel" name="chatroomNameLabel">
+								<property name="sizePolicy">
+									<sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+										<horstretch>0</horstretch>
+										<verstretch>0</verstretch>
+									</sizepolicy>
+								</property>
+								<property name="minimumSize">
+									<size>
+										<width>0</width>
+										<height>25</height>
+									</size>
+								</property>
+								<property name="maximumSize">
+									<size>
+										<width>16777215</width>
+										<height>25</height>
+									</size>
+								</property>
+								<property name="text">
+									<string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:600; color:#00aa00;&quot;&gt;Chatroom Name&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+								</property>
+								<property name="alignment">
+									<set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+								</property>
+							</widget>
+						</item>
+						<item>
+							<widget class="QLabel" name="lastSeenLabel">
+								<property name="maximumSize">
+									<size>
+										<width>16777215</width>
+										<height>20</height>
+									</size>
+								</property>
+								<property name="text">
+									<string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:9pt; color:#707070;&quot;&gt;lastseen&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+								</property>
+							</widget>
+						</item>
+					</layout>
+				</item>
+				<item>
+					<widget class="QListWidget" name="messageListWidget">
+						<property name="styleSheet">
+							<string notr="true">
+								QListWidget {
+								background-color: #F0F2F5;  /* Same as panel background */
+								border: none;
+								outline: none;
+								padding: 0;
+								}
+
+								QListWidget::item {
+								border-bottom: 1px solid #E9EDEF;  /* Very subtle separator */
+								padding: 10px;
+								}
+
+								QListWidget::item:selected {
+								background-color: #EBEBEB;  /* Subtle highlight */
+								}
+
+								QListWidget::item:hover {
+								background-color: #F5F5F5;
+								}
+							</string>
+						</property>
+					</widget>
+				</item>
+				<item>
+					<layout class="QHBoxLayout" name="horizontalLayout">
+						<property name="spacing">
+							<number>29</number>
+						</property>
+						<property name="topMargin">
+							<number>9</number>
+						</property>
+						<item>
+							<widget class="QLineEdit" name="messageInput">
+								<property name="sizePolicy">
+									<sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+										<horstretch>0</horstretch>
+										<verstretch>0</verstretch>
+									</sizepolicy>
+								</property>
+								<property name="minimumSize">
+									<size>
+										<width>0</width>
+										<height>79</height>
+									</size>
+								</property>
+								<property name="maximumSize">
+									<size>
+										<width>832</width>
+										<height>16777215</height>
+									</size>
+								</property>
+								<property name="styleSheet">
+									<string notr="true">
+										QLineEdit {
+										font-size: 16px;
+										padding: 8px 15px;
+										border-radius: 20px;
+										border: 1px solid #E0E0E0;
+										background-color: white;
+										min-height: 45px;
+										/* Remove fixed minimum width */
+										/* min-width: 900px; */
+										/* Remove contradictory width */
+										/* width: 350px; */
+										/* Set a more reasonable max-width */
+										max-width: 800px;
+										margin: 8px 0;
+										}
+
+										QLineEdit:focus {
+										border: 2px solid #25D366;
+										background-color: #FAFAFA;
+										}
+									</string>
+								</property>
+							</widget>
+						</item>
+						<item>
+							<widget class="QPushButton" name="sendButton">
+								<property name="minimumSize">
+									<size>
+										<width>130</width>
+										<height>81</height>
+									</size>
+								</property>
+								<property name="styleSheet">
+									<string notr="true">
+										QPushButton {
+										background-color: #25D366;
+										color: white;
+										font-size: 16px;
+										font-weight: bold;
+										border: none;
+										border-radius: 8px;
+										padding: 10px 20px;
+										min-height: 45px;
+										min-width: 80px;
+										max-width: 100px;
+										margin: 8px 5px;
+										}
+
+										QPushButton:hover {
+										background-color: #1ebd5a;
+										}
+
+										QPushButton:pressed {
+										background-color: #139e4a;
+										}
+									</string>
+								</property>
+								<property name="text">
+									<string>Send</string>
+								</property>
+							</widget>
+						</item>
+					</layout>
+				</item>
+			</layout>
+		</widget>
+		<widget class="QMenuBar" name="menuBar">
+			<property name="geometry">
+				<rect>
+					<x>0</x>
+					<y>0</y>
+					<width>1306</width>
+					<height>26</height>
+				</rect>
+			</property>
+		</widget>
+		<widget class="QToolBar" name="mainToolBar">
+			<attribute name="toolBarArea">
+				<enum>TopToolBarArea</enum>
+			</attribute>
+			<attribute name="toolBarBreak">
+				<bool>false</bool>
+			</attribute>
+		</widget>
+		<widget class="QStatusBar" name="statusBar"/>
+	</widget>
+	<layoutdefault spacing="6" margin="11"/>
+	<resources>
+		<include location="trial2.qrc"/>
+	</resources>
+	<connections/>
+</ui>

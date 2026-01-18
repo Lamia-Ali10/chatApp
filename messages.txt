@@ -1,0 +1,6 @@
+M009|1|1010|llll|2025-05-11|19:26|unseen|
+M001|CR101|User123|dwr|2025-05-11|15:39|unseen|
+M011|1|1020|1wer|2025-05-14|14:24|seen|
+M002|1|1010|This Message was Deleted|2025-05-11|16:18|unseen|
+M005|3|1010|janaa|1999-05-11|18:25|unseen|
+M006|3|1010|lamia|2025-05-11|18:26|unseen|

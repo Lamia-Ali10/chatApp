@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A85FD466-0C25-43AE-A410-1273EB1E6363}</ProjectGuid>
+    <Keyword>QtVS_v304</Keyword>
+    <WindowsTargetPlatformVersion Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">10.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformVersion Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">10.0</WindowsTargetPlatformVersion>
+    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt_defaults.props')">
+    <Import Project="$(QtMsBuild)\qt_defaults.props" />
+  </ImportGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="QtSettings">
+    <QtInstall>msvc2019_64</QtInstall>
+    <QtModules>core;gui;widgets</QtModules>
+    <QtBuildConfig>debug</QtBuildConfig>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="QtSettings">
+    <QtInstall>msvc2019_64</QtInstall>
+    <QtModules>core;gui;widgets</QtModules>
+    <QtBuildConfig>release</QtBuildConfig>
+  </PropertyGroup>
+  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') or !Exists('$(QtMsBuild)\qt.props')">
+    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />
+  </Target>
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
+    <ClCompile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ClCompile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Groupdescribtion.cpp" />
+    <ClCompile Include="story.cpp" />
+    <ClCompile Include="veiwcontact.cpp" />
+    <QtRcc Include="D:\chatshot\add_newGroup.qrc" />
+    <QtRcc Include="D:\chatshot\logingui.qrc" />
+    <QtRcc Include="D:\chatshot\new_contact.qrc" />
+    <QtRcc Include="D:\chatshot\profiledescription.qrc" />
+    <QtRcc Include="D:\chatshot\projectwhatsAPP.qrc" />
+    <QtRcc Include="D:\chatshot\QtWidgetsApplication4.qrc" />
+    <QtRcc Include="D:\chatshot\Registrationgui.qrc" />
+    <QtRcc Include="D:\chatshot\trial2.qrc" />
+    <QtRcc Include="QtWidgetsApplication1.qrc" />
+    <QtRcc Include="veiwcontact.qrc" />
+    <QtUic Include="D:\chatshot\add_newGroup.ui" />
+    <QtUic Include="D:\chatshot\logingui.ui" />
+    <QtUic Include="D:\chatshot\new_contact.ui" />
+    <QtUic Include="D:\chatshot\profiledescription.ui" />
+    <QtUic Include="D:\chatshot\projectwhatsAPP.ui" />
+    <QtUic Include="D:\chatshot\QtWidgetsApplication4.ui" />
+    <QtUic Include="D:\chatshot\Registrationgui.ui" />
+    <QtUic Include="D:\chatshot\trial2.ui" />
+    <QtUic Include="E:\chatshot\edit_profile.ui" />
+    <QtUic Include="Groupdescribtion.ui" />
+    <QtUic Include="QtWidgetsApplication1.ui" />
+    <QtMoc Include="QtWidgetsApplication1.h" />
+    <ClCompile Include="D:\chatshot\add_newGroup.cpp" />
+    <ClCompile Include="D:\chatshot\Authenticator.cpp" />
+    <ClCompile Include="D:\chatshot\Chatdata.cpp" />
+    <ClCompile Include="D:\chatshot\Chatmanager.cpp" />
+    <ClCompile Include="D:\chatshot\Chatroom.cpp" />
+    <ClCompile Include="D:\chatshot\FileManager.cpp" />
+    <ClCompile Include="D:\chatshot\Login.cpp" />
+    <ClCompile Include="D:\chatshot\logingui.cpp" />
+    <ClCompile Include="D:\chatshot\main.cpp" />
+    <ClCompile Include="D:\chatshot\Message.cpp" />
+    <ClCompile Include="D:\chatshot\MessageManger.cpp" />
+    <ClCompile Include="D:\chatshot\new_contact.cpp" />
+    <ClCompile Include="D:\chatshot\profiledescription.cpp" />
+    <ClCompile Include="D:\chatshot\projectwhatsAPP.cpp" />
+    <ClCompile Include="D:\chatshot\QtWidgetsApplication4.cpp" />
+    <ClCompile Include="D:\chatshot\Registration.cpp" />
+    <ClCompile Include="D:\chatshot\Registrationgui.cpp" />
+    <ClCompile Include="D:\chatshot\trial2.cpp">
+      <DynamicSource Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">input</DynamicSource>
+      <QtMocFileName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(Filename).moc</QtMocFileName>
+      <DynamicSource Condition="'$(Configuration)|$(Platform)'=='Release|x64'">input</DynamicSource>
+      <QtMocFileName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(Filename).moc</QtMocFileName>
+    </ClCompile>
+    <ClCompile Include="D:\chatshot\User.cpp" />
+    <ClCompile Include="E:\chatshot\edit_profile.cpp" />
+    <ClCompile Include="QtWidgetsApplication1.cpp" />
+    <QtUic Include="story.ui" />
+    <QtUic Include="veiwcontact.ui" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="story.h" />
+    <QtMoc Include="Groupdescribtion.h" />
+    <QtMoc Include="veiwcontact.h" />
+    <QtMoc Include="E:\chatshot\edit_profile.h" />
+    <QtMoc Include="D:\chatshot\add_newGroup.h" />
+    <ClInclude Include="D:\chatshot\Authenticator.h" />
+    <ClInclude Include="D:\chatshot\Chatdata.h" />
+    <ClInclude Include="D:\chatshot\Chatmanager.h" />
+    <ClInclude Include="D:\chatshot\Chatroom.h" />
+    <ClInclude Include="D:\chatshot\FileManager.h" />
+    <ClInclude Include="D:\chatshot\json.hpp" />
+    <ClInclude Include="D:\chatshot\Login.h" />
+    <QtMoc Include="D:\chatshot\logingui.h" />
+    <ClInclude Include="D:\chatshot\MessageManger.h" />
+    <QtMoc Include="D:\chatshot\new_contact.h" />
+    <ClInclude Include="D:\chatshot\Registration.h" />
+    <QtMoc Include="D:\chatshot\Registrationgui.h" />
+    <ClInclude Include="D:\chatshot\Status.h" />
+    <ClInclude Include="D:\chatshot\User.h" />
+    <QtMoc Include="D:\chatshot\trial2.h" />
+    <QtMoc Include="D:\chatshot\QtWidgetsApplication4.h" />
+    <QtMoc Include="D:\chatshot\projectwhatsAPP.h" />
+    <QtMoc Include="D:\chatshot\profiledescription.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="D:\chatshot\messages.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">
+    <Import Project="$(QtMsBuild)\qt.targets" />
+  </ImportGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
